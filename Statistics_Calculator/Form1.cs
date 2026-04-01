@@ -130,6 +130,7 @@ namespace Statistics_Calculator
 
         }
 
+        //exit the application 
         private void btnExit_Click(object sender, EventArgs e)
         {
             Application.Exit();
